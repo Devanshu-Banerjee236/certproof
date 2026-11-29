@@ -47,9 +47,9 @@ All 10 manual contract test cases passed in the Remix VM on 29 November 2026. Se
 
 ## AI Usage & Acknowledgement
 - Tool: Claude
-- Used for:contract code, website code, test case design, documentation, presentation, step-by-step guidance during testing and recording the test results
+- Used for:contract code, website code, test case design, documentation, presentation
 - Primarily AI-generated: the contract, the frontend, the testing guide, this README and the first draft of the slides
-- My contributions: compiling and testing in Remix, deploying the contract, setting up GitHub and Vercel, checking the live website
+- My contributions: compiling and testing in Remix,recording the test results,connected MetaMask to Remix for testnet deployment, deploying the contract, setting up GitHub and Vercel, checking the live website
 - My changes to the AI output: added my contract address, deployment links and test results; no changes to the contract logic
 
 ## Future scope
