@@ -1,0 +1,4 @@
+SAMPLE CERTIFICATE - NOT REAL
+Student: Demo Student
+Certificate ID: DEMO-001
+Course: Blockchain Basics

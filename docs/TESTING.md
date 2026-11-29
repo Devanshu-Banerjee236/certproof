@@ -20,12 +20,14 @@ Accounts: **A** deploys (admin). **B** and **C** are two other Remix accounts.
 
 Note for test 4: `issue(H)` succeeded (screenshot 1). The status 1 result (screenshot 2) is from a second hash, `0x22...22`, also issued by B. Test 7 therefore uses `0x33...33` as the unknown hash.
 
-## Website checks (after deployment)
+## Live website checks (Sepolia, 29 November 2026)
 
-| # | Action | Expected | Result |
-|---|---|---|---|
-| W1 | Verify a file that was never issued | NOT FOUND | |
-| W2 | Admin approves the issuer, issuer issues the file, verify it | VALID | |
-| W3 | Edit a copy of the file and verify it | NOT FOUND | |
-| W4 | Issuer revokes the file, verify it | REVOKED | |
-| W5 | An unapproved wallet tries to issue | "not an approved issuer" message | |
+Verification was done on the website. Approving, issuing and revoking were done in Remix with MetaMask, because MetaMask flagged the website's address as unsafe when connecting a wallet.
+
+| # | Action | Expected | Result | Screenshot |
+|---|---|---|---|---|
+| W1 | Approve own wallet in Remix, issue a sample file's hash, verify the file on the website | VALID | Pass | [view](screenshots/web-valid.jpg) |
+| W2 | Verify an edited copy (never issued) on the website | NOT FOUND | Pass | [view](screenshots/web-edited-notfound.jpg) |
+| W3 | Revoke the original in Remix, verify it on the website | REVOKED | Pass | [view](screenshots/web-revoked.jpg) |
+
+The website's own wallet buttons were not tested against the live contract.

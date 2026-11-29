@@ -28,7 +28,7 @@ Records can change only through the contract's rules, every change is public, an
 - Network: Ethereum Sepolia testnet (chain ID 11155111)
 - Contract address: `0x564d17306AaDC15ee5D39bDFe1970ec872849c4c`
 - Block explorer: [verified contract on Blockscout](https://eth-sepolia.blockscout.com/address/0x564d17306AaDC15ee5D39bDFe1970ec872849c4c?tab=contract) (source also verified on Sourcify)
-- Live website:https://certproof-frontend.vercel.app
+- Live website (verification): https://certproof-frontend.vercel.app
 
 ## How to run
 1. In Remix, compile and deploy the contract.
@@ -37,8 +37,13 @@ Records can change only through the contract's rules, every change is public, an
 
 To run locally: `python -m http.server 8000 --directory frontend`, then open `http://localhost:8000`.
 
+## Using the app
+- **Verify:** choose a file on the website and click **Verify certificate**. No wallet is needed.
+- **Approve, issue, revoke:** use Remix with MetaMask on Sepolia and the deployed contract.
+- **Known issue:** MetaMask flags the website's address as unsafe when connecting a wallet. Do not connect through that warning. The website's wallet actions have not been tested live.
+
 ## Testing
-All 10 manual contract test cases passed in the Remix VM on 29 November 2026. See [docs/TESTING.md](docs/TESTING.md) for results and screenshots.
+All 10 manual contract test cases passed in the Remix VM on 29 November 2026. The live website checks (valid, edited file, revoked) also passed. See [docs/TESTING.md](docs/TESTING.md) for results and screenshots.
 
 ## Security considerations
 - Role checks on every state change; empty and duplicate hashes rejected.
@@ -47,10 +52,10 @@ All 10 manual contract test cases passed in the Remix VM on 29 November 2026. Se
 
 ## AI Usage & Acknowledgement
 - Tool: Claude
-- Used for:contract code, website code, test case design, documentation, presentation
+- Used for: suggesting the project, contract code, website code, test case design, documentation, presentation, guidance during testing, deployment and troubleshooting, and writing up the test results
 - Primarily AI-generated: the contract, the frontend, the testing guide, this README and the first draft of the slides
-- My contributions: compiling and testing in Remix,recording the test results,connected MetaMask to Remix for testnet deployment, deploying the contract, setting up GitHub and Vercel, checking the live website
-- My changes to the AI output: added my contract address, deployment links and test results; no changes to the contract logic
+- My contributions: compiling and testing in Remix, recording the test results with screenshots, creating a test wallet, connecting MetaMask with Remix, deploying the contract, uploading to GitHub, publishing on Vercel and testing the live website
+- My changes to the AI output: provided my contract address, deployment links and test results; no changes to the contract logic
 
 ## Future scope
 QR codes linking to verification, batch issuing with a Merkle root, multi-signature admin, a Layer 2 network, and zero-knowledge proofs for selective disclosure.
