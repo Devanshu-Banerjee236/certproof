@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f5ef; color: #2f3a4d; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 96px; }
+h1, h2 { color: #14213d; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; }
+section { background: #fffdf8; border: 1px solid #ddd6c6; border-radius: 12px; padding: 20px; margin-top: 16px; }
+.small { font-size: .875rem; color: #5a6478; }
+code { display: block; overflow-wrap: anywhere; background: #eee9dc; padding: 10px; border-radius: 6px; }
+input[type="text"] { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #b9b19f; border-radius: 6px; font: inherit; }
+button { padding: 10px 16px; margin: 4px 8px 4px 0; border: 0; border-radius: 6px; background: #14213d; color: #fff; font: inherit; cursor: pointer; }
+button.danger { background: #9b2c1f; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+#result:not(:empty) { margin-top: 12px; padding: 14px; border-radius: 8px; white-space: pre-line; overflow-wrap: anywhere; }
+#result.valid { background: #dcefdc; color: #15501f; }
+#result.revoked { background: #f8dcd7; color: #7c2015; }
+#result.notfound { background: #f6e8c8; color: #5f4400; }
+#message:not(:empty) { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 608px; margin: 0 auto; padding: 14px; background: #14213d; color: #fff; border-radius: 8px; overflow-wrap: anywhere; }

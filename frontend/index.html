@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CertProof</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CertProof</h1>
+      <p>Check whether a certificate file is genuine, unchanged and not revoked.</p>
+      <p id="network" class="small"></p>
+    </header>
+
+    <section>
+      <h2>1. Choose a certificate file</h2>
+      <input type="file" id="file">
+      <p class="small">The file stays on your device. Only its SHA-256 hash is used.</p>
+      <code id="hash">No file selected</code>
+    </section>
+
+    <section>
+      <h2>2. Verify</h2>
+      <button id="verify" class="needs-file" disabled>Verify certificate</button>
+      <div id="result" role="status"></div>
+    </section>
+
+    <section>
+      <h2>Issuer actions</h2>
+      <p class="small">Needs MetaMask and an approved issuer account.</p>
+      <button id="connect">Connect wallet</button>
+      <p id="account" class="small">Wallet not connected</p>
+      <button id="issue" class="needs-file" disabled>Issue certificate</button>
+      <button id="revoke" class="needs-file danger" disabled>Revoke certificate</button>
+    </section>
+
+    <section>
+      <h2>Admin actions</h2>
+      <label for="issuer">Issuer wallet address</label>
+      <input type="text" id="issuer" placeholder="0x..." autocomplete="off">
+      <button id="approve">Approve issuer</button>
+      <button id="remove" class="danger">Remove issuer</button>
+    </section>
+
+    <p id="message" role="status"></p>
+    <footer class="small">Test network project. Do not use real funds or sensitive data.</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
