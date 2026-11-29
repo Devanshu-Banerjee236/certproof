@@ -28,7 +28,7 @@ Records can change only through the contract's rules, every change is public, an
 - Network: Ethereum Sepolia testnet (chain ID 11155111)
 - Contract address: `0x564d17306AaDC15ee5D39bDFe1970ec872849c4c`
 - Block explorer: [verified contract on Blockscout](https://eth-sepolia.blockscout.com/address/0x564d17306AaDC15ee5D39bDFe1970ec872849c4c?tab=contract) (source also verified on Sourcify)
-- Live website: `[fill in]`
+- Live website:https://certproof-frontend.vercel.app
 
 ## How to run
 1. In Remix, compile and deploy the contract.
