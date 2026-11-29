@@ -28,7 +28,7 @@ Records can change only through the contract's rules, every change is public, an
 - Network: Ethereum Sepolia testnet (chain ID 11155111)
 - Contract address: `0x564d17306AaDC15ee5D39bDFe1970ec872849c4c`
 - Block explorer: [verified contract on Blockscout](https://eth-sepolia.blockscout.com/address/0x564d17306AaDC15ee5D39bDFe1970ec872849c4c?tab=contract) (source also verified on Sourcify)
-- Live website (verification): https://certproof-frontend.vercel.app
+- Live website (verification): https://certproof-web3-frontend.vercel.app
 
 ## How to run
 1. In Remix, compile and deploy the contract.
@@ -52,9 +52,9 @@ All 10 manual contract test cases passed in the Remix VM on 29 November 2026. Th
 
 ## AI Usage & Acknowledgement
 - Tool: Claude
-- Used for: suggesting the project, contract code, website code, test case design, documentation, presentation, guidance during testing, deployment and troubleshooting, and writing up the test results
+- Used for:contract code, website code, test case design, documentation, presentation, guidance during testing,troubleshooting, and writing up the test results
 - Primarily AI-generated: the contract, the frontend, the testing guide, this README and the first draft of the slides
-- My contributions: compiling and testing in Remix, recording the test results with screenshots, creating a test wallet, connecting MetaMask with Remix, deploying the contract, uploading to GitHub, publishing on Vercel and testing the live website
+- My contributions: compiling and testing in Remix, recording the test results, creating a test wallet, connecting MetaMask with Remix, deploying the contract, uploading to GitHub, publishing on Vercel and testing the live website
 - My changes to the AI output: provided my contract address, deployment links and test results; no changes to the contract logic
 
 ## Future scope
